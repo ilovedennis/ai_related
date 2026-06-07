@@ -1,36 +1,51 @@
-# Useful Tools for Vibe Coding & Research
+# 🛠️ Essential Tools for Vibe Coding & Research
 
-This document lists recommended tools for Speech-to-Text (STT), cloud services, and academic research.
+A curated list of high-productivity tools for Speech-to-Text, terminal management, and academic research.
+
+---
 
 ## 🎙️ Speech-to-Text (STT)
 
-### Online STT Tools
-These tools offer high accuracy and seamless integration but have usage limits on their free tiers.
+Maximize your "Vibe Coding" speed with these high-accuracy voice-to-text solutions.
+
+### 🌐 Online AI Tools (Recommended)
+These provide the best punctuation and accuracy via advanced AI models.
 
 *   **[Typeless](https://www.typeless.com/)**
-    *   **Free Tier:** 8,000 words per week.
+    *   **Free Tier:** 8,000 words / week.
+    *   *Best for consistent, high-volume dictation.*
 *   **[Wispr Flow](https://wisprflow.ai/)**
-    *   **Free Tier:** 2,000 words per week.
-    *   **Features:** Supports multi-language dictation.
+    *   **Free Tier:** 2,000 words / week.
+    *   *Best for multilingual support and smooth app integration.*
 
-> **💡 Pro Tip:** Using both Typeless and Wispr Flow provides a combined 10,000 words per week, which is sufficient for most users.
+> **💡 Efficiency Hack:** Use both to get **10,000 words/week** for free!
 
-### Offline / System-Native STT
-These tools are unlimited and built directly into your OS, though they may be less accurate than the online options above.
+### 💻 OS Native (Unlimited & Offline)
+Built-in tools with no limits, though accuracy may be slightly lower.
 
-*   **Windows:** Press `Win + H` to activate the embedded STT.
-*   **macOS:** Press the `Ctrl` key twice to start dictation.
+*   **Windows:** `Win + H` (Launch Dictation)
+*   **macOS:** Double-press `Ctrl` (Start Dictation)
 
----
-
-## ☁️ Cloud Services
-
-### Google Cloud Platform
-*   **Offer:** New users typically receive $300 in free credits, which can be used for their Speech-to-Text API and other services.
+### ☁️ Developer Cloud
+*   **[Google Cloud STT](https://cloud.google.com/speech-to-text)**
+    *   **Bonus:** New accounts get **$300 free credits** for 90 days. Ideal for bulk processing or API integration.
 
 ---
 
-## 📝 Research & Paper Study
+## 🖥️ Terminal Emulators
 
-### [SciSpace](https://typeset.io/)
-*   An AI-powered tool designed to help researchers read, understand, and analyze scientific papers efficiently.
+Upgrade your command-line experience with these modern alternatives.
+
+| Tool | Platform | Best For... |
+| :--- | :--- | :--- |
+| **[iShell Pro](https://ishell.app/)** | iOS / macOS | Professional SSH & remote server management on mobile. |
+| **[Ghostty](https://ghostty.org/)** | macOS (Linux soon) | Blazing fast, GPU-accelerated performance with a native feel. |
+| **[Tabby](https://tabby.sh/)** | Win / Mac / Linux | Ultimate customization, plugins, and built-in SSH/Serial support. |
+
+---
+
+## 📝 Research & Study
+
+*   **[SciSpace](https://typeset.io/)**
+    *   Your AI research assistant.
+    *   **Capabilities:** Explains complex PDFs, extracts key insights, and automates literature reviews across thousands of papers.
