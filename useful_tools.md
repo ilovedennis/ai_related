@@ -42,6 +42,13 @@ Upgrade your command-line experience with these modern alternatives.
 | **[Ghostty](https://ghostty.org/)** | macOS (Linux soon) | Blazing fast, GPU-accelerated performance with a native feel. |
 | **[Tabby](https://tabby.sh/)** | Win / Mac / Linux | Ultimate customization, plugins, and built-in SSH/Serial support. |
 
+
+
+---
+## pdf to markdown
+
+### [doc-cleaner] https://github.com/notoriouslab/doc-cleaner
+### [Marker-pdf] https://github.com/datalab-to/marker
 ---
 
 ## 📝 Research & Study
